@@ -6,5 +6,5 @@ The application need the Google App Engine platform.<br />
 It runs with Java SDK and javascript.<br />
 If you use Java v.8, please follow [these patches] before.
 
-* [Local environment](./How-to-install-locally)
-* [Google Cloud environment](./How-to-install-on-Google-Cloud)
+* [Local environment](./Installation#How-to-install-locally)
+* [Google Cloud environment](./Installation#How-to-install-on-Google-Cloud)
