@@ -40,7 +40,7 @@ $ git clone https://github.com/bioversity/Crop-Ontology.git
 
 
 # Run
-After download the `appengine-sdk` (remember the [patched version](https://github.com/gubi/Google-App-Engine-1.9.64-FIXES)), rest in the same directory that contains it type in the terminal:<br />
+After download the `appengine-sdk` (remember the [patched version](https://github.com/gubi/Google-App-Engine-1.9.64-FIXES)), in the same directory that contains it type in the terminal:<br />
 ### Run
 The default port is `3000`, you can change it if you have different needs.
 ``` shell
